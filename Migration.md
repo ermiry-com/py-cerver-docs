@@ -1,10 +1,18 @@
 # Migration
 
-The breaking changes of each version are in [incompatibilities.md](https://github.com/ermiry-com/py-cerver/blob/master/incompatibilities.md) of the repository. This page has the steps to move a service from 0.9.8 to 1.0.
+The breaking changes of each version are in [incompatibilities.md](https://github.com/ermiry-com/py-cerver/blob/main/incompatibilities.md) of the repository.
+
+# From 1.1 to 1.2
+
+pycerver 1.2 needs cerver 2.1, and pycerver 1.1 needs cerver 2.0: update both together. Eleven names changed, and a web cerver keeps its connections after their responses. The chapter [From pycerver 1.1](https://github.com/ermiry-com/py-cerver/blob/main/guide/09-from-pycerver-1.1.md) of the guide updates a service step by step.
+
+# From 0.9.8 to 1.0
+
+These are the changes of 1.0. Do them, and go on to the version that you install: 1.0 does not load with cerver 2.0b-74 or newer.
 
 ## 1. cerver
 
-pycerver 1.0 needs `libcerver.so` 2.0b-64 or newer. In a Dockerfile, `CERVER_VERSION=2.0b-64`, and `pycerver==1.0`.
+Install the cerver of the version of pycerver that you move to: 2.0.x for 1.1.29, 2.1 for 1.2. In a Dockerfile, change `CERVER_VERSION` and the version of pycerver together.
 
 ## 2. Imports
 
