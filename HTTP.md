@@ -77,7 +77,7 @@ The admin routes (`/cerver/info`, `/cerver/stats`, `/cerver/metrics`...) take th
 
 ## Constants
 
-- **status:** `HTTP_STATUS_OK`, `HTTP_STATUS_CREATED`, `HTTP_STATUS_BAD_REQUEST`, ... with `http_status_string ()`; the type is `HttpStatus`
-- **headers:** `HTTP_HEADER_CONTENT_TYPE`, `HTTP_HEADER_AUTHORIZATION`, `HTTP_HEADER_REAL_IP`, ... with `http_header_string ()`; the type is `HttpHeaderType`
-- **content types:** `HTTP_CONTENT_TYPE_JSON`, `HTTP_CONTENT_TYPE_HTML`, ... with `http_content_type_by_extension ()` and `http_content_type_mime ()`; the type is `ContentType`
+- **status:** `HTTP_STATUS_OK`, `HTTP_STATUS_CREATED`, `HTTP_STATUS_BAD_REQUEST`, ... with `http_status_to_string ()`; the type is `HttpStatus`
+- **headers:** `HTTP_HEADER_CONTENT_TYPE`, `HTTP_HEADER_AUTHORIZATION`, `HTTP_HEADER_REAL_IP`, ... with `http_header_to_string ()`; the type is `HttpHeaderType`
+- **content types:** `HTTP_CONTENT_TYPE_JSON`, `HTTP_CONTENT_TYPE_HTML`, ... with `http_content_type_with_extension ()` and `http_content_type_mime ()`; the type is `ContentType`
 - **JWT algorithms:** `JWT_ALG_HS256`, `JWT_ALG_RS256`, `JWT_ALG_ES256`, ... with `jwt_alg_str ()`; the type is `JwtAlgorithm`

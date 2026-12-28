@@ -10,7 +10,7 @@ The handler of an endpoint gets the `request`, and reads it with the functions o
 | `cerver.http.requests.query` | The query and its values |
 | `cerver.http.requests.body` | The body, and the body as JSON |
 | `cerver.http.requests.multipart` | The parts and files of a multipart request |
-| `cerver.http.requests.methods` | `REQUEST_METHOD_*` and `http_request_method_str ()` |
+| `cerver.http.requests.methods` | `REQUEST_METHOD_*` and `http_request_method_to_string ()` |
 | `cerver.http.multipart` | The functions of a single part (`MultiPart`) |
 
 ## Values as Python text
